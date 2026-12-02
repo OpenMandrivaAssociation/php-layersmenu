@@ -5,7 +5,7 @@
 Summary:	Hierarchical menu system to prepare "on the fly" DHTML menus
 Name:		php-layersmenu
 Version:	3.2.0
-Release:	9
+Release:	10
 License:	GPL
 Group:		Networking/Other
 URL:		https://phplayersmenu.sourceforge.net/
